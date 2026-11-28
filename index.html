@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
-  <script type="text/javascript" src="https://me.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=E3kMKK2T5dKTLQ1WIL10xLCaxltVrcWitdqTZa9APvbmf4r1sPGGKwh0vRciD3BHqL32aOqg44sBEK--7zPYbR62qfCTWXIlLKLzb4nhAeEufjuJa2e2iajjnKYm8U6bruki8DWYehkd4dT7DFds0K5goT4s1LoXcQtE8tVATybI4IgJxWZTUqhvJz2sX1v2m5qNrwZ-bjc-V6qPGu6JAMePD7fl3ddoFbEjegU2X1IPV2T2wqVc2eVMKKf-K4m96zOjwPiSR66y0wy7m49y4Pf5nmBAVSfDX7wT9mXpGB5X_Oc_P5FR-fX3A6HudOAk" charset="UTF-8"></script><link rel="stylesheet" crossorigin="anonymous" href="https://me.kis.v2.scr.kaspersky-labs.com/E3E8934C-235A-4B0E-825A-35A08381A191/abn/main.css?attr=aHR0cHM6Ly9jb250cmlidXRpb24udXNlcmNvbnRlbnQuZ29vZ2xlLmNvbS9kb3dubG9hZD9jPUNneGlZWEprWDNOMGIzSmhaMlVTVUJJTmNtVnpjRzl1YzJWZlpHRjBZUm9fQ2pCak1qWmhZVEEzT0RrelpURmpaR1JqTURBd05qWXhNV1l5WW1WbU0yRTNZakF4TXpBMk1HRmtaR014WmpJNU5HUVNDeElIRU1fdW44bjRCeGdCJmZpbGVuYW1lPWluZGV4Lmh0bWwmb3BpPTEwMzEzNTA1MA"/><style>
+  <script type="text/javascript" src="https://me.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=6HIPMcT6iVs64-H6IoTEfUsbDWG4bbNXabILRZ1Kx9SrCWH9NKXL1d4HyaqZ8SKASiP-WrWTaDf7mOgV0HywpAUtqAE_oaTPoFi4C4yVWdD71N4mWKl0-ubUUNkh3yUhgBVNNBugXm8xuf7BHSIWUidPSUVAnLkRCSov6t3BBddKpXAqViQqIOk3doo3GmclAIjg-VcVmnG24Jb3gXwyKJAx8PKim-RLOxYqNIN3Ip6kCtE0ZWfP4XtYwfR3PqWvyHY-hZmGD-GqzNAuhPQ92_j5Wj_yZFguwChpSULy3WYRgTMMqJfc_-JAOkD1uviT" charset="UTF-8"></script><link rel="stylesheet" crossorigin="anonymous" href="https://me.kis.v2.scr.kaspersky-labs.com/E3E8934C-235A-4B0E-825A-35A08381A191/abn/main.css?attr=aHR0cHM6Ly9jb250cmlidXRpb24udXNlcmNvbnRlbnQuZ29vZ2xlLmNvbS9kb3dubG9hZD9jPUNneGlZWEprWDNOMGIzSmhaMlVTVUJJTmNtVnpjRzl1YzJWZlpHRjBZUm9fQ2pCbVpXVTVNalprT1RSbE5tTTRNelEyTURBd05qWXhOVGMyWXpjNE16ZzNZVEF4TXpBM01UQm1aREF6TlRCaE9HTVNDeElIRU1fdW44bjRCeGdCJmZpbGVuYW1lPWluZGV4LXYyLmh0bWwmb3BpPTEwMzEzNTA1MA"/><style>
     /* =========================================================================
        COLOR TOKENS & THEME VARIABLES
        ========================================================================= */
@@ -734,6 +734,188 @@
     }
 
     /* =========================================================================
+       TAB 2B: PAPERS / ARTIGOS / ARTÍCULOS
+       ========================================================================= */
+    .papers-intro {
+      margin-bottom: 2rem;
+    }
+
+    .papers-heading {
+      font-size: 1.65rem;
+      font-weight: 500;
+      letter-spacing: -0.015em;
+      margin-bottom: 0.55rem;
+      color: var(--text);
+    }
+
+    .papers-desc {
+      font-size: 0.96rem;
+      font-style: italic;
+      color: var(--text-muted);
+      line-height: 1.66;
+    }
+
+    .papers-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1.85rem;
+    }
+
+    .paper-card {
+      background-color: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.65rem 1.7rem;
+      transition: border-color 0.18s ease;
+    }
+
+    .paper-card:hover {
+      border-color: var(--text-muted);
+    }
+
+    .paper-title {
+      font-size: 1.44rem;
+      font-weight: 500;
+      line-height: 1.3;
+      color: var(--text);
+      margin: 0.35rem 0 0.25rem;
+    }
+
+    .paper-subtitle {
+      font-size: 1.02rem;
+      font-style: italic;
+      color: var(--text-muted);
+      line-height: 1.5;
+      margin-bottom: 1.05rem;
+    }
+
+    .paper-abstract {
+      font-size: 0.96rem;
+      line-height: 1.72;
+      color: var(--text);
+      margin-bottom: 1rem;
+    }
+
+    .paper-scope-note {
+      font-size: 0.86rem;
+      line-height: 1.62;
+      color: var(--text-muted);
+      border-left: 2px solid var(--accent);
+      padding: 0.2rem 0 0.2rem 0.95rem;
+      margin: 1rem 0 1.35rem;
+    }
+
+    .paper-editions {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.85rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .edition-box {
+      background-color: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.95rem 1.05rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+    }
+
+    .edition-name {
+      font-family: var(--mono);
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .edition-desc {
+      font-size: 0.84rem;
+      line-height: 1.52;
+      color: var(--text-muted);
+      flex: 1;
+    }
+
+    .edition-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-top: 0.25rem;
+    }
+
+    .pdf-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      border: 1px solid var(--border);
+      color: var(--text);
+      background-color: var(--bg-elevated);
+      font-family: var(--mono);
+      font-size: 0.68rem;
+      padding: 0.36rem 0.72rem;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: all 0.15s ease;
+    }
+
+    .pdf-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      background-color: var(--accent-soft);
+      text-decoration: none;
+    }
+
+    .paper-footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .paper-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+
+    .paper-tag {
+      font-family: var(--mono);
+      font-size: 0.64rem;
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.16rem 0.55rem;
+    }
+
+    .paper-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .paper-external-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1.15rem;
+    }
+
+    @media (max-width: 600px) {
+      .paper-card {
+        padding: 1.25rem 1.2rem;
+      }
+
+      .paper-editions {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* =========================================================================
        TAB 3: ABOUT / SOBRE / ACERCA
        ========================================================================= */
     .about-view h1 {
@@ -898,6 +1080,7 @@
         <nav aria-label="Main navigation" id="mainNav">
           <div class="nav-group">
             <button type="button" class="nav-link active" data-view="notes" id="navNotes">Notes</button>
+            <button type="button" class="nav-link" data-view="papers" id="navPapers">Papers</button>
             <button type="button" class="nav-link" data-view="books" id="navBooks">Books</button>
             <button type="button" class="nav-link" data-view="about" id="navAbout">About</button>
           </div>
@@ -1539,6 +1722,89 @@ Una demostración colosal verificada por máquina debería tratarse siempre como
 ];
 
     /* =========================================================================
+       3B. PAPERS — STANDALONE WORKING PAPERS (DUAL EDITIONS: EN & PT)
+       ========================================================================= */
+    const PAPERS = [
+      {
+        id: "ring-of-gyges-in-silicon",
+        date: "2026-11-28",
+        year: "2026",
+        author: "catphilosophie",
+        license: "CC BY-NC-ND 4.0",
+        status: {
+          en: "Working Paper",
+          pt: "Working Paper",
+          es: "Documento de Trabajo"
+        },
+        title: {
+          en: "The Ring of Gyges in Silicon",
+          pt: "O Anel de Giges em Silício",
+          es: "El Anillo de Giges en Silicio"
+        },
+        subtitle: {
+          en: "Compensatory Fallacies, Simplex Overconfidence, and the Structural Limits of Isolated Alignment Layers",
+          pt: "Falácias Compensatórias, Sobreconfiança no Simplex e os Limites Estruturais de Camadas Isoladas de Alinhamento",
+          es: "Falacias Compensatorias, Sobreconfianza en el Simplex y los Límites Estructurales de las Capas Aisladas de Alineación"
+        },
+        abstract: {
+          en: "Modern language models and secondary neural moderators evaluate candidate actions through continuous linear combinations projected onto the probability simplex. This working paper examines three structural limits of that geometry: how additive scoring industrializes Plato's Ring of Gyges by letting fluency purchase exemption from factual or safety invariants; why sparse simplex projections worsen epistemic overconfidence by crushing abstention under near-ties; and why stacked neural evaluators and isolated horizontal 'virtue layers' hit hard correlation and institutional ceilings. In response, it sketches the minimal principles of non-Archimedean constitutional gating, a Socratic daimonion outside neural weights, and external abstention beyond the simplex.",
+          pt: "Modelos de linguagem modernos e moderadores neurais secundários avaliam ações candidatas por meio de combinações lineares contínuas projetadas no simplex de probabilidades. Este artigo examina três limites estruturais dessa geometria: como a pontuação aditiva industrializa o Anel de Giges de Platão ao permitir que a fluência compre isenção diante de violações factuais ou de segurança; por que projeções esparsas no simplex pioram a sobreconfiança epistêmica ao esmagar a abstenção em quase-empates; e por que comitês de juízes neurais e 'camadas de virtude' isoladas esbarram em tetos de correlação e limites institucionais. Em resposta, delineia os princípios mínimos de portões constitucionais não-arquimedianos, um daimonion socrático fora dos pesos neurais e abstenção externa além do simplex.",
+          es: "Los modelos de lenguaje modernos y los moderadores neuronales secundarios evalúan acciones candidatas mediante combinaciones lineales continuas proyectadas sobre el simplex de probabilidades. Este documento de trabajo examina tres límites estructurales de esa geometría: cómo la puntuación aditiva industrializa el Anillo de Giges de Platón al permitir que la fluidez compre exención frente a violaciones fácticas o de seguridad; por qué las proyecciones dispersas empeoran la sobreconfianza epistémica al aplastar la abstención en casi-empates; y por qué los paneles de jueces neuronales y las 'capas de virtud' aisladas chocan contra techos de correlación y límites institucionales. Como respuesta, esboza los principios mínimos de las compuertas constitucionales no arquimedianas, un daimonion socrático fuera de los pesos neuronales y la abstención externa más allá del simplex."
+        },
+        scopeNote: {
+          en: "Available in two complementary editions: the Philosophical Edition develops the complete conceptual argument without equations; the Formal Edition presents Theorems 1–2, Propositions 1–2, full proofs, numerical tables, and expanded technical references.",
+          pt: "Disponível em duas edições complementares: a Edição Filosófica desenvolve o argumento conceitual completo sem cálculos ou equações; a Edição Formal apresenta os Teoremas 1–2, Proposições 1–2, demonstrações integrais, tabelas numéricas e referências técnicas expandidas.",
+          es: "Disponible en dos ediciones complementarias (con PDFs en inglés y portugués): la Edición Filosófica desarrolla el argumento conceptual completo sin ecuaciones; la Edición Formal presenta los Teoremas 1–2, las Proposiciones 1–2, demostraciones íntegras, tablas numéricas y referencias técnicas ampliadas."
+        },
+        keywords: {
+          en: ["Formal Epistemology", "AI Ethics", "Decision Theory", "Virtue Ethics"],
+          pt: ["Epistemologia Formal", "Ética de IA", "Teoria da Decisão", "Ética das Virtudes"],
+          es: ["Epistemología Formal", "Ética de IA", "Teoría de la Decisión", "Ética de las Virtudes"]
+        },
+        editions: {
+          philosophical: {
+            label: {
+              en: "Philosophical Edition",
+              pt: "Edição Filosófica",
+              es: "Edición Filosófica"
+            },
+            desc: {
+              en: "Purely conceptual argument in prose, without equations or numerical tables.",
+              pt: "Argumento puramente conceitual em prosa, sem equações nem tabelas numéricas.",
+              es: "Argumento puramente conceptual en prosa, sin ecuaciones ni tablas numéricas."
+            },
+            files: [
+              { langCode: "EN", label: "PDF · English", href: "papers/the_ring_of_gyges_in_silicon.pdf" },
+              { langCode: "PT", label: "PDF · Português", href: "papers/o_anel_de_giges_em_silicio.pdf" }
+            ]
+          },
+          formal: {
+            label: {
+              en: "Formal Edition",
+              pt: "Edição Formal",
+              es: "Edición Formal"
+            },
+            desc: {
+              en: "Includes Theorems 1–2, Propositions 1–2, full proofs, numerical checks, and technical citations.",
+              pt: "Inclui Teoremas 1–2, Proposições 1–2, provas completas, tabelas numéricas e citações técnicas.",
+              es: "Incluye Teoremas 1–2, Proposiciones 1–2, pruebas completas, tablas numéricas y citas técnicas."
+            },
+            files: [
+              { langCode: "EN", label: "PDF · English", href: "papers/the_ring_of_gyges_in_silicon_formal.pdf" },
+              { langCode: "PT", label: "PDF · Português", href: "papers/o_anel_de_giges_em_silicio_formal.pdf" }
+            ]
+          }
+        },
+        // Add external archive links here once published (e.g. PhilArchive / Zenodo DOI):
+        // externalLinks: [
+        //   { label: "PhilArchive", url: "https://philarchive.org/rec/..." },
+        //   { label: "Zenodo DOI", url: "https://doi.org/10.5281/zenodo..." }
+        // ]
+        externalLinks: []
+      }
+    ];
+
+    /* =========================================================================
        4. UI STRINGS & TRANSLATIONS (EN | PT | ES)
        ========================================================================= */
     const THEME_LABELS = {
@@ -1567,6 +1833,7 @@ Una demostración colosal verificada por máquina debería tratarse siempre como
         htmlLang: "en",
         subtitle: "Notes on philosophy, politics, and other matters.",
         navNotes: "Notes",
+        navPapers: "Papers",
         navBooks: "Books",
         navAbout: "About",
         themeLight: "Light",
@@ -1598,8 +1865,17 @@ Una demostración colosal verificada por máquina debería tratarse siempre como
         aboutP1: "<strong>catphilosophie</strong> is an open personal notebook for thoughts on philosophy, politics, science, technology, and the shared world we are building.",
         aboutP2: "An honest note right at the door: <strong>I am not a philosopher, nor a physicist, nor a mathematician</strong>. I do not write from an academic chair or claim to hold final answers. What lives here are personal ideas, questions that keep me awake, and sincere attempts to think clearly in a time moving faster than we can digest.",
         aboutQuote: "“This space does not exist to settle debates, but to invite anyone—with or without credentials—to pause for a moment and think through these questions together.”",
-        aboutP3Before: "The notebook moves along two companion tracks: longer standalone reflections gathered under ",
-        aboutP3Mid: ", and open book chapters alongside shorter passages born during writing under ",
+        papersHeading: "Working Papers",
+        papersDesc: "Standalone open-access papers in formal epistemology, decision theory, and AI ethics—published in companion philosophical and formal editions.",
+        paperSingular: "paper",
+        paperPlural: "papers",
+        searchPapersPlaceholder: "Search papers by title, keyword, or topic...",
+        emptyPapers: "No papers match this search.",
+        copyCitation: "Copy citation",
+        toastCitationCopied: "Citation copied.",
+        aboutP3Before: "The notebook moves along three companion tracks: standalone reflections gathered under ",
+        aboutP3Mid1: ", structured working papers in philosophical and formal editions under ",
+        aboutP3Mid2: ", and open book chapters alongside shorter passages born during writing under ",
         aboutP3After: ". Feel free to read, disagree, carry forward whatever resonates, and leave behind whatever does not.",
         licenseTitle: "OPEN READING · CC BY-NC-ND 4.0",
         licenseText: "Unless otherwise noted, all essays, chapters, and fragments in this notebook circulate freely under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0)."
@@ -1608,6 +1884,7 @@ Una demostración colosal verificada por máquina debería tratarse siempre como
         htmlLang: "pt-BR",
         subtitle: "Notas sobre filosofia, política e outros assuntos.",
         navNotes: "Pensamentos",
+        navPapers: "Artigos",
         navBooks: "Livros",
         navAbout: "Sobre",
         themeLight: "Claro",
@@ -1639,8 +1916,17 @@ Una demostración colosal verificada por máquina debería tratarse siempre como
         aboutP1: "O <strong>catphilosophie</strong> é um caderno pessoal aberto de anotações sobre filosofia, política, ciência, tecnologia e o mundo compartilhado que estamos construindo.",
         aboutP2: "Um aviso sincero logo na porta de entrada: <strong>eu não sou filósofo, nem físico, nem matemático</strong>. Não escrevo a partir de uma cátedra acadêmica nem com a pretensão de entregar respostas definitivas. O que vive aqui são ideias pessoais, perguntas que me tiram o sono e tentativas honestas de pensar com clareza em uma época que muda depressa demais.",
         aboutQuote: "“Este espaço não existe para encerrar debates, mas para convidar qualquer pessoa — com ou sem diploma — a parar um instante e pensar junto sobre essas questões.”",
-        aboutP3Before: "O caderno caminha em duas frentes complementares: reflexões independentes mais longas reunidas em ",
-        aboutP3Mid: ", além de capítulos abertos e passagens mais curtas nascidas durante a escrita dos livros em ",
+        papersHeading: "Artigos",
+        papersDesc: "Artigos independentes de acesso aberto em epistemologia formal, teoria da decisão e ética de IA — publicados em edições complementares filosófica e formal.",
+        paperSingular: "artigo",
+        paperPlural: "artigos",
+        searchPapersPlaceholder: "Buscar artigos por título, palavra-chave ou tema...",
+        emptyPapers: "Nenhum artigo encontrado para esta busca.",
+        copyCitation: "Copiar citação",
+        toastCitationCopied: "Citação copiada.",
+        aboutP3Before: "O caderno caminha em três frentes complementares: reflexões independentes mais longas reunidas em ",
+        aboutP3Mid1: ", artigos estruturados em edições filosófica e formal em ",
+        aboutP3Mid2: ", além de capítulos abertos e passagens mais curtas nascidas durante a escrita dos livros em ",
         aboutP3After: ". Sinta-se livre para ler, discordar, levar adiante o que fizer sentido e deixar para trás o que não servir.",
         licenseTitle: "LEITURA ABERTA · CC BY-NC-ND 4.0",
         licenseText: "Salvo indicação em contrário, todos os ensaios, capítulos e fragmentos deste caderno circulam livremente sob a licença Creative Commons Atribuição-NãoComercial-SemDerivações 4.0 Internacional (CC BY-NC-ND 4.0)."
@@ -1649,6 +1935,7 @@ Una demostración colosal verificada por máquina debería tratarse siempre como
         htmlLang: "es",
         subtitle: "Notas sobre filosofía, política y otros asuntos.",
         navNotes: "Notas",
+        navPapers: "Artículos",
         navBooks: "Libros",
         navAbout: "Acerca",
         themeLight: "Claro",
@@ -1680,8 +1967,17 @@ Una demostración colosal verificada por máquina debería tratarse siempre como
         aboutP1: "<strong>catphilosophie</strong> es un cuaderno personal abierto de apuntes sobre filosofía, política, ciencia, tecnología y el mundo compartido que estamos construyendo.",
         aboutP2: "Una advertencia sincera desde la entrada: <strong>no soy filósofo, ni físico, ni matemático</strong>. No escribo desde una cátedra académica ni pretendo ofrecer respuestas definitivas. Lo que habita aquí son ideas personales, preguntas que me quitan el sueño e intentos honestos de pensar con claridad en una época que cambia demasiado deprisa.",
         aboutQuote: "“Este espacio no existe para cerrar debates, sino para invitar a cualquier persona —con o sin títulos— a detenerse un instante y pensar juntos estas cuestiones.”",
-        aboutP3Before: "El cuaderno avanza en dos frentes complementarios: reflexiones independientes más extensas reunidas en ",
-        aboutP3Mid: ", además de capítulos abiertos y pasajes breves nacidos durante la escritura de los libros en ",
+        papersHeading: "Artículos",
+        papersDesc: "Artículos independientes de acceso abierto en epistemología formal, teoría de la decisión y ética de IA, publicados en ediciones complementarias filosófica y formal.",
+        paperSingular: "artículo",
+        paperPlural: "artículos",
+        searchPapersPlaceholder: "Buscar artículos por título, palabra clave o tema...",
+        emptyPapers: "No se encontraron artículos para esta búsqueda.",
+        copyCitation: "Copiar cita",
+        toastCitationCopied: "Cita copiada.",
+        aboutP3Before: "El cuaderno avanza en tres frentes complementarios: reflexiones independientes más extensas reunidas en ",
+        aboutP3Mid1: ", artículos estructurados en ediciones filosófica y formal en ",
+        aboutP3Mid2: ", además de capítulos abiertos y pasajes breves nacidos durante la escritura de los libros en ",
         aboutP3After: ". Siéntete libre de leer, discrepar, llevar contigo lo que resuene y dejar atrás lo que no te sirva.",
         licenseTitle: "LECTURA ABIERTA · CC BY-NC-ND 4.0",
         licenseText: "Salvo indicación en contrario, todos los ensayos, capítulos y fragmentos de este cuaderno circulan libremente bajo la licencia Creative Commons Atribución-NoComercial-SinDerivadas 4.0 Internacional (CC BY-NC-ND 4.0)."
@@ -1715,11 +2011,13 @@ Una demostración colosal verificada por máquina debería tratarse siempre como
     const state = {
       lang: getInitialLang(),
       theme: getInitialTheme(),
-      view: "notes", // 'notes' | 'note' | 'books' | 'chapter' | 'about'
+      view: "notes", // 'notes' | 'note' | 'papers' | 'books' | 'chapter' | 'about'
       activeNoteId: null,
       activeChapterId: null,
+      activePaperId: null,
       selectedCategory: null,
       notesSearch: "",
+      papersSearch: "",
       selectedBookTheme: null,
       booksSearch: ""
     };
@@ -1862,6 +2160,7 @@ Una demostración colosal verificada por máquina debería tratarse siempre como
       document.documentElement.lang = t.htmlLang;
       document.getElementById("siteSubtitle").textContent = t.subtitle;
       document.getElementById("navNotes").textContent = t.navNotes;
+      document.getElementById("navPapers").textContent = t.navPapers;
       document.getElementById("navBooks").textContent = t.navBooks;
       document.getElementById("navAbout").textContent = t.navAbout;
       document.getElementById("footerNote").textContent = t.footerNote;
@@ -1889,6 +2188,18 @@ Una demostración colosal verificada por máquina debería tratarse siempre como
         state.view = "notes";
         state.activeNoteId = null;
         state.activeChapterId = null;
+        state.activePaperId = null;
+      } else if (hash === "papers") {
+        state.view = "papers";
+        state.activeNoteId = null;
+        state.activeChapterId = null;
+        state.activePaperId = null;
+      } else if (hash.startsWith("paper/")) {
+        const slug = decodeURIComponent(hash.slice(6));
+        state.view = "papers";
+        state.activeNoteId = null;
+        state.activeChapterId = null;
+        state.activePaperId = PAPERS.some(p => p.id === slug) ? slug : null;
       } else if (hash === "books") {
         state.view = "books";
         state.activeNoteId = null;
@@ -1933,6 +2244,8 @@ Una demostración colosal verificada por máquina debería tratarse siempre como
       applyChrome();
       if (state.view === "note") {
         renderSingleNote();
+      } else if (state.view === "papers") {
+        renderPapers();
       } else if (state.view === "chapter") {
         renderSingleChapter();
       } else if (state.view === "books") {
@@ -2370,6 +2683,165 @@ Una demostración colosal verificada por máquina debería tratarse siempre como
       });
     }
 
+    /* --- TAB 2C: PAPERS / ARTIGOS / ARTÍCULOS --- */
+    function getFilteredPapers() {
+      const q = state.papersSearch.trim().toLowerCase();
+      if (!q) return PAPERS;
+      return PAPERS.filter(p => {
+        const title = (p.title[state.lang] || p.title.en).toLowerCase();
+        const subtitle = (p.subtitle[state.lang] || p.subtitle.en).toLowerCase();
+        const abs = (p.abstract[state.lang] || p.abstract.en).toLowerCase();
+        const kws = (p.keywords[state.lang] || p.keywords.en).join(" ").toLowerCase();
+        return title.includes(q) || subtitle.includes(q) || abs.includes(q) || kws.includes(q);
+      });
+    }
+
+    function buildPaperCitation(paper) {
+      const title = paper.title[state.lang] || paper.title.en;
+      const subtitle = paper.subtitle[state.lang] || paper.subtitle.en;
+      const status = paper.status[state.lang] || paper.status.en;
+      const url = `${window.location.origin}${window.location.pathname}#paper/${encodeURIComponent(paper.id)}`;
+      return `${paper.author} (${paper.year}). "${title}: ${subtitle}." ${status}. ${url}`;
+    }
+
+    function buildPapersMarkup(items, t) {
+      if (!items.length) {
+        return `<p class="empty-state">${escapeHtml(t.emptyPapers)}</p>`;
+      }
+      return `
+        <div class="papers-list">
+          ${items.map(paper => {
+            const status = paper.status[state.lang] || paper.status.en;
+            const title = paper.title[state.lang] || paper.title.en;
+            const subtitle = paper.subtitle[state.lang] || paper.subtitle.en;
+            const abs = paper.abstract[state.lang] || paper.abstract.en;
+            const scopeNote = paper.scopeNote[state.lang] || paper.scopeNote.en;
+            const kws = paper.keywords[state.lang] || paper.keywords.en;
+            const philEd = paper.editions.philosophical;
+            const formEd = paper.editions.formal;
+            const extLinks = Array.isArray(paper.externalLinks) && paper.externalLinks.length
+              ? `<div class="paper-external-links">
+                  ${paper.externalLinks.map(link => `
+                    <a class="pdf-btn" href="${escapeHtml(link.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(link.label)} ↗</a>
+                  `).join("")}
+                </div>`
+              : "";
+
+            return `
+              <article class="paper-card" id="paper-${escapeHtml(paper.id)}">
+                <div class="note-meta">
+                  <span class="note-category">${escapeHtml(status)}</span>
+                  <span aria-hidden="true">·</span>
+                  <time datetime="${escapeHtml(paper.date)}">${escapeHtml(formatDate(paper.date, state.lang))}</time>
+                  <span aria-hidden="true">·</span>
+                  <span>${escapeHtml(paper.author)}</span>
+                  <span aria-hidden="true">·</span>
+                  <span>${escapeHtml(paper.license)}</span>
+                </div>
+                <h2 class="paper-title">${escapeHtml(title)}</h2>
+                <p class="paper-subtitle">${escapeHtml(subtitle)}</p>
+                <p class="paper-abstract">${formatInline(abs)}</p>
+                <p class="paper-scope-note">${formatInline(scopeNote)}</p>
+                <div class="paper-editions">
+                  <div class="edition-box">
+                    <span class="edition-name">${escapeHtml(philEd.label[state.lang] || philEd.label.en)}</span>
+                    <p class="edition-desc">${escapeHtml(philEd.desc[state.lang] || philEd.desc.en)}</p>
+                    <div class="edition-links">
+                      ${philEd.files.map(file => `
+                        <a class="pdf-btn" href="${escapeHtml(file.href)}" target="_blank" rel="noopener noreferrer">${escapeHtml(file.label)} ↗</a>
+                      `).join("")}
+                    </div>
+                  </div>
+                  <div class="edition-box">
+                    <span class="edition-name">${escapeHtml(formEd.label[state.lang] || formEd.label.en)}</span>
+                    <p class="edition-desc">${escapeHtml(formEd.desc[state.lang] || formEd.desc.en)}</p>
+                    <div class="edition-links">
+                      ${formEd.files.map(file => `
+                        <a class="pdf-btn" href="${escapeHtml(file.href)}" target="_blank" rel="noopener noreferrer">${escapeHtml(file.label)} ↗</a>
+                      `).join("")}
+                    </div>
+                  </div>
+                </div>
+                ${extLinks}
+                <div class="paper-footer">
+                  <div class="paper-tags">
+                    ${kws.map(kw => `<span class="paper-tag">${escapeHtml(kw)}</span>`).join("")}
+                  </div>
+                  <div class="paper-actions">
+                    <button type="button" class="btn" data-copy-paper-citation="${escapeHtml(paper.id)}">${escapeHtml(t.copyCitation)}</button>
+                    <button type="button" class="btn" data-copy-paper-link="${escapeHtml(paper.id)}">${escapeHtml(t.copyLink)}</button>
+                  </div>
+                </div>
+              </article>
+            `;
+          }).join("")}
+        </div>
+      `;
+    }
+
+    function bindPaperEvents(t) {
+      appEl.querySelectorAll("[data-copy-paper-citation]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const paper = PAPERS.find(p => p.id === btn.dataset.copyPaperCitation);
+          if (!paper) return;
+          copyText(buildPaperCitation(paper), t.toastCitationCopied);
+        });
+      });
+
+      appEl.querySelectorAll("[data-copy-paper-link]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const shareUrl = `${window.location.origin}${window.location.pathname}#paper/${encodeURIComponent(btn.dataset.copyPaperLink)}`;
+          copyText(shareUrl, t.toastLinkCopied);
+        });
+      });
+    }
+
+    function renderPapers() {
+      const t = UI[state.lang];
+      const filtered = getFilteredPapers();
+      const showSearch = PAPERS.length >= 3;
+
+      appEl.innerHTML = `
+        <section class="papers-intro">
+          <h1 class="papers-heading">${escapeHtml(t.papersHeading)}</h1>
+          <p class="papers-desc">${escapeHtml(t.papersDesc)}</p>
+        </section>
+        ${showSearch ? `
+          <section class="controls">
+            <input
+              type="search"
+              id="papersSearchInput"
+              class="search-box"
+              placeholder="${escapeHtml(t.searchPapersPlaceholder)}"
+              value="${escapeHtml(state.papersSearch)}"
+              aria-label="${escapeHtml(t.searchPapersPlaceholder)}"
+            />
+          </section>
+        ` : ""}
+        <div id="papersContainer">
+          ${buildPapersMarkup(filtered, t)}
+        </div>
+      `;
+
+      if (showSearch) {
+        const searchInput = document.getElementById("papersSearchInput");
+        searchInput.addEventListener("input", e => {
+          state.papersSearch = e.target.value;
+          document.getElementById("papersContainer").innerHTML = buildPapersMarkup(getFilteredPapers(), t);
+          bindPaperEvents(t);
+        });
+      }
+
+      bindPaperEvents(t);
+
+      if (state.activePaperId) {
+        const target = document.getElementById(`paper-${state.activePaperId}`);
+        if (target) {
+          target.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      }
+    }
+
     /* --- TAB 3: ABOUT --- */
     function renderAbout() {
       const t = UI[state.lang];
@@ -2381,7 +2853,7 @@ Una demostración colosal verificada por máquina debería tratarse siempre como
           <p>${t.aboutP2}</p>
           <blockquote class="about-quote">${escapeHtml(t.aboutQuote)}</blockquote>
           <p>
-            ${escapeHtml(t.aboutP3Before)}<button type="button" class="inline-link-btn" id="aboutGoNotes">${escapeHtml(t.navNotes)}</button>${escapeHtml(t.aboutP3Mid)}<button type="button" class="inline-link-btn" id="aboutGoBooks">${escapeHtml(t.navBooks)}</button>${escapeHtml(t.aboutP3After)}
+            ${escapeHtml(t.aboutP3Before)}<button type="button" class="inline-link-btn" id="aboutGoNotes">${escapeHtml(t.navNotes)}</button>${escapeHtml(t.aboutP3Mid1)}<button type="button" class="inline-link-btn" id="aboutGoPapers">${escapeHtml(t.navPapers)}</button>${escapeHtml(t.aboutP3Mid2)}<button type="button" class="inline-link-btn" id="aboutGoBooks">${escapeHtml(t.navBooks)}</button>${escapeHtml(t.aboutP3After)}
           </p>
           <div class="license-box">
             <strong>${escapeHtml(t.licenseTitle)}</strong>
@@ -2395,6 +2867,16 @@ Una demostración colosal verificada por máquina debería tratarse siempre como
         state.activeNoteId = null;
         state.activeChapterId = null;
         window.location.hash = "notes";
+        render();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+
+      document.getElementById("aboutGoPapers").addEventListener("click", () => {
+        state.view = "papers";
+        state.activeNoteId = null;
+        state.activeChapterId = null;
+        state.activePaperId = null;
+        window.location.hash = "papers";
         render();
         window.scrollTo({ top: 0, behavior: "smooth" });
       });
@@ -2417,6 +2899,7 @@ Una demostración colosal verificada por máquina debería tratarse siempre como
       state.view = "notes";
       state.activeNoteId = null;
       state.activeChapterId = null;
+      state.activePaperId = null;
       state.selectedCategory = null;
       state.notesSearch = "";
       window.location.hash = "notes";
@@ -2429,6 +2912,7 @@ Una demostración colosal verificada por máquina debería tratarse siempre como
         state.view = btn.dataset.view;
         state.activeNoteId = null;
         state.activeChapterId = null;
+        state.activePaperId = null;
         window.location.hash = state.view;
         render();
         window.scrollTo({ top: 0, behavior: "smooth" });
